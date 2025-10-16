@@ -1,0 +1,5 @@
+{
+  "name": "Distribution System Survey Planner",
+  "description": "An application for surveying and designing electrical distribution systems. Users can place poles and cables on a map, add equipment details to each component, and generate a summary of all required materials for the project.",
+  "requestFramePermissions": []
+}
